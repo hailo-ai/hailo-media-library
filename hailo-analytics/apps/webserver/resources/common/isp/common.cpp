@@ -177,6 +177,9 @@ static constexpr const char *SENSOR_IMX334_NAME = "imx334";
 static constexpr const char *SENSOR_IMX664_NAME = "imx664";
 static constexpr const char *SENSOR_IMX307_NAME = "imx307";
 static constexpr const char *SENSOR_IMX662_NAME = "imx662";
+static constexpr const char *SENSOR_OS02C10_NAME = "os02c10";
+static constexpr const char *SENSOR_OS02H10_NAME = "os02h10";
+static constexpr const char *SENSOR_OX02D10_NAME = "ox02d10";
 
 SensorModel webserver::common::get_sensor_type()
 {
@@ -215,6 +218,18 @@ SensorModel webserver::common::get_sensor_type()
             {
                 return SensorModel::SENSOR_IMX662;
             }
+            if (name.find(SENSOR_OS02C10_NAME) == 0)
+            {
+                return SensorModel::SENSOR_OS02C10;
+            }
+            if (name.find(SENSOR_OS02H10_NAME) == 0)
+            {
+                return SensorModel::SENSOR_OS02H10;
+            }
+            if (name.find(SENSOR_OX02D10_NAME) == 0)
+            {
+                return SensorModel::SENSOR_OX02D10;
+            }
         }
     }
     WEBSERVER_LOG_ERROR("No supported sensor found in {}", SENSOR_PATH);
@@ -231,6 +246,9 @@ const std::unordered_map<SensorModel, std::vector<Resolution>> sensor_resolution
     {SensorModel::SENSOR_IMX664, {Resolution::_HD, Resolution::_FHD, Resolution::_QHD, Resolution::_4MP}},
     {SensorModel::SENSOR_IMX307, {Resolution::_HD, Resolution::_FHD, Resolution::_QHD, Resolution::_4K}},
     {SensorModel::SENSOR_IMX662, {Resolution::_HD, Resolution::_FHD, Resolution::_QHD, Resolution::_4K}},
+    {SensorModel::SENSOR_OS02C10, {Resolution::_HD, Resolution::_FHD, Resolution::_QHD, Resolution::_4K}},
+    {SensorModel::SENSOR_OS02H10, {Resolution::_HD, Resolution::_FHD, Resolution::_QHD, Resolution::_4K}},
+    {SensorModel::SENSOR_OX02D10, {Resolution::_HD, Resolution::_FHD, Resolution::_QHD, Resolution::_4K}},
     {SensorModel::SENSOR_UNKNOWN,
      {Resolution::_HD, Resolution::_FHD, Resolution::_QHD, Resolution::_5MP, Resolution::_4K, Resolution::_SD}}};
 }

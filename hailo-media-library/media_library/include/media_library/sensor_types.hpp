@@ -45,6 +45,9 @@ enum class SensorType
     IMX715,
     IMX307,
     IMX662,
+    OS02C10,
+    OS02H10,
+    OX02D10,
 };
 
 enum class Resolution

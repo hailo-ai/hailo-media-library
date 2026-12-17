@@ -195,6 +195,9 @@ enum class SensorModel
     SENSOR_IMX664,
     SENSOR_IMX307,
     SENSOR_IMX662,
+    SENSOR_OS02C10,
+    SENSOR_OS02H10,
+    SENSOR_OX02D10,
     SENSOR_UNKNOWN
 };
 
@@ -206,6 +209,9 @@ NLOHMANN_JSON_SERIALIZE_ENUM(SensorModel, {
                                               {SensorModel::SENSOR_IMX664, "IMX664"},
                                               {SensorModel::SENSOR_IMX307, "IMX307"},
                                               {SensorModel::SENSOR_IMX662, "IMX662"},
+                                              {SensorModel::SENSOR_OS02C10, "OS02C10"},
+                                              {SensorModel::SENSOR_OS02H10, "OS02H10"},
+                                              {SensorModel::SENSOR_OX02D10, "OX02D10"},
                                               {SensorModel::SENSOR_UNKNOWN, "Unknown"},
                                           })
 

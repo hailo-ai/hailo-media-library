@@ -36,6 +36,9 @@
 #include "imx664_capabilities.hpp"
 #include "imx307_capabilities.hpp"
 #include "imx662_capabilities.hpp"
+#include "os02c10_capabilities.hpp"
+#include "os02h10_capabilities.hpp"
+#include "ox02d10_capabilities.hpp"
 
 namespace sensor_config
 {
@@ -61,6 +64,9 @@ inline std::unordered_map<SensorType, SensorCapabilities> all_sensor_capabilitie
     {SensorType::IMX664, sensor_config::imx664::capabilities},
     {SensorType::IMX307, sensor_config::imx307::capabilities},
     {SensorType::IMX662, sensor_config::imx662::capabilities},
+    {SensorType::OS02C10, sensor_config::os02c10::capabilities},
+    {SensorType::OS02H10, sensor_config::os02h10::capabilities},
+    {SensorType::OX02D10, sensor_config::ox02d10::capabilities},
 };
 
 inline std::vector<std::string> sensor_index_to_video_device{"/dev/video0", "/dev/video3"};
