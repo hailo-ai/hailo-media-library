@@ -23,7 +23,7 @@ For more details, refer to :ref:`media-library-configurations-label`.
 Reference Configuration Files
 =============================
 
-To facilitate integration, Hailo provides reference configuration files for the Sony IMX678, IMX675, IMX715, IMX662 sensors and Theia SL410M lens. For a complete list of all supported camera sensor modules, please refer to the Hailo-15 Approved Vendor List. These configurations align with common use cases in our reference application, including:
+To facilitate integration, Hailo provides reference configuration files for the Sony IMX678, IMX675, IMX715, IMX662 sensors and Theia SL410M lens, and for the OmniVision OS02C10, OS02H10 and OX02D10 sensors. For a complete list of all supported camera sensor modules, please refer to the Hailo-15 Approved Vendor List. These configurations align with common use cases in our reference application, including:
 
 - **Daylight**: System tuned for a well-lit environment, with the sensor working in single exposure and ISP denoising enabled.
 - **High Dynamic Range (HDR)**: System tuned for a high dynamic range environment, with the HDR 2-DOL feature enabled.
